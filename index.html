@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Toastify css link -->
+     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <!-- js link file -->
+     <script src="js/script.js" defer></script>
+    <title>Array and its Loops</title>
+</head>
+<body class="bg-[#F1FAEE] text-[14px]">
+    <!-- header of the page -->
+    <header class="bg-purple-950 ">
+  <!-- Navbar -->
+  <nav class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between 
+              text-white p-4 w-full md:w-[80%] mx-auto">
+    
+    <!-- Left content -->
+    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-8 text-center sm:text-left">
+      <h1 class="font-bold text-[18px]">Assignments</h1>
+      <p>Chapter 15–20</p>
+    </div>
+
+    <!-- Search form -->
+    <form class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+      <input 
+        type="text" 
+        placeholder="Search" 
+        class="border rounded px-4 py-1 bg-white text-black outline-none w-full sm:w-auto"
+      >
+      <button 
+        class="border rounded px-4 py-1 hover:bg-white hover:text-black 
+               transition-all duration-500 cursor-pointer"
+      >
+        Search
+      </button>
+    </form>
+
+  </nav>
+</header>
+<!-- main content of the page -->
+ <main class="w-[80%] max-w-6xl mx-auto px-4 ">
+  <h1 class="text-center pt-8 md:pt-12 text-xl md:text-2xl font-semibold">
+    Chapter #15–20 | Arrays, Methods & For Loop
+  </h1>
+  <hr class="mt-4 w-2/3 mx-auto"/>
+
+  <!-- section 1 -->
+  <section class="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-20 mt-10">
+    
+    <!-- Input Box -->
+    <div class="w-full md:w-1/2">
+      <h2 class="mt-4 text-xl md:text-2xl text-center md:text-left pl-46 font-[500]">
+        Input
+      </h2>
+      <div class="w-full border rounded min-h-[100px] flex flex-col sm:flex-row items-center justify-center mt-6 p-4 gap-3">
+        <input 
+          type="text" 
+          placeholder="Type Something..." 
+          class="border px-4 py-2 rounded bg-white w-full sm:w-[250px] outline-none" id="inputText"
+        >
+        <button 
+          class="border rounded px-4 py-2 hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer" id="clear"
+        >
+          Clear
+        </button>
+      </div>
+    </div>
+
+    <!-- Original String -->
+    <div class="w-full md:w-1/2">
+      <h2 class="mt-4 text-xl md:text-2xl text-center md:text-left pl-38 font-[500]">
+        Original String
+      </h2>
+      <div class="w-full border rounded min-h-[100px] flex items-center justify-center mt-6 bg-blue-950 text-white text-center p-4">
+        <p class="text-base md:text-[16px] leading-relaxed">
+          1) Faisalabad, 2) Lahore, 3) Karachi, 4) Islamabad,<br/>
+          5) Burewala, 6) Shikupura, 7) Kashmir
+        </p>
+      </div> 
+    </div>
+
+  </section>
+
+  <!-- section 2 -->
+
+  <!-- section 2 -->
+<section class="flex flex-col md:flex-row justify-between gap-10 md:gap-20 mt-12">
+
+  <!-- Buttons Section -->
+  <div class="w-full md:w-1/2">
+    <h1 class="text-xl md:text-2xl font-[500] text-center md:text-left mb-46 md:mb-6 ml-46">
+      Buttons
+    </h1>
+
+    <div class="w-full border rounded min-h-[200px] p-4 flex flex-col sm:flex-row sm:flex-wrap justify-center gap-3 ">
+      <button class="border rounded bg-red-500 text-white hover:bg-red-700 px-4 mt-4 py-2 h-[40px] cursor-pointer w-full sm:w-auto" id="btn-1">Simple Alert</button>
+      <button class="border rounded bg-red-500 text-white hover:bg-red-700 px-4 mt-4 py-2 h-[40px] cursor-pointer w-full sm:w-auto" id="btn-2">Print My Name</button>
+      <button class="border rounded bg-red-500 text-white hover:bg-red-700 px-4 mt-4 py-2 h-[40px] cursor-pointer w-full sm:w-auto" id="btn-3">Print All City</button>
+      <button class="border rounded bg-red-500 text-white hover:bg-red-700 px-4 mt-4 py-2 h-[40px] cursor-pointer w-full sm:w-auto" id="btn-4">Add Your City in List</button>
+      <button class="border rounded bg-red-500 text-white hover:bg-red-700 px-4 mt-4 py-2 h-[40px] cursor-pointer w-full sm:w-auto" id="btn-5">Generate Table</button>
+    </div>
+  </div>
+
+  <!-- Output Section -->
+  <div class="w-full md:w-1/2">
+    <h1 class="  text-xl md:text-2xl font-[500] text-center md:text-left mb-6 md:mb-6 ml-36">
+      Output / Result
+    </h1>
+
+    <div class="w-full border rounded min-h-[200px] text-center p-6" id="output">
+      <!-- Output here -->
+    </div>
+
+    <div class="flex justify-center md:justify-center">
+      <button class="  mt-6 border rounded bg-transparent py-2 px-4 hover:bg-red-700 transition-all duration-300 cursor-pointer hover:text-white" id='clear1'>
+        Clear Output
+      </button>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+ <!-- footer of the page -->
+  <footer>
+    <div class="bg-purple-950 text-white text-center p-4 mt-12">
+      <p>&copy; 2026 Assignments By <span class="text-purple-100 font-bold">Muhammad Umair Ahmad</span></p>
+    </div>
+  </footer>
+<!-- Toastify  js link-->
+ <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>
